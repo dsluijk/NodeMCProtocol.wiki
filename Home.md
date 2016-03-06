@@ -6,7 +6,7 @@ This wiki covers everything to mod the module.
 
 The server variable returned by the setup is an object which gives access to every single function and variable of the server. This is a overview of these variables.
 
-System variables are variables used on lower level. We do not want to hide them, but these are dangerous if you don't know what you are doing. These are prefixed with an underscore ( _ ).
+System variables are variables used on lower level. We do not want to hide them, but these are dangerous if you don't know what you are doing. There are no docs for them, but they are documented in the source. These variables are prefixed with an underscore ( _ ).
 
 | Variable      | Use |
 | ------------- |---------------|
