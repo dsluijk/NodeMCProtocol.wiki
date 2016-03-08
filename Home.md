@@ -11,7 +11,7 @@ The server variable returned by the setup is an object which gives access to eve
 | Variable      | Use |
 | ------------- |---------------|
 | [mc.config](https://github.com/AtlasDev/NodeMCProtocol/wiki/Config) | Object holding config variables |
-|  |  |
 | **System variables** | *Do not use unless knowing what you are doing!* |
 | mc._net | Raw TCP connection manager |
 | mc._net.server | Net server |
+| [mc._clients](https://github.com/AtlasDev/NodeMCProtocol/wiki/Clients) | Array of clients, NOT the same as players! |
