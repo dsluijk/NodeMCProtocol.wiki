@@ -1,7 +1,7 @@
 ##mc._clients
 **This is a low level object!**
 
-This is an array of clients, as defined below. **Clients are NOT the same as a player. Please use players if possible!**
+This is an array of clients, as defined below. Clients are NOT the same as a player. Please use players if possible!
 
 ####Client definition
 A client is a native net [socket](https://nodejs.org/api/net.html#net_class_net_socket) object (with all the functions). with some extended functions.
