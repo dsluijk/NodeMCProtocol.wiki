@@ -6,7 +6,7 @@ This is an array of clients, as defined below. Clients are NOT the same as a pla
 ####Client definition
 A client is a native net [socket](https://nodejs.org/api/net.html#net_class_net_socket) object (with all the functions). with some extended functions.
 
-**All of the variables should be treated like they are read-only!**
+**All of the variables should be treated like they are read-only!** You can really mess with the server if you change any variable.
 
 | Variable      | Type | Use |
 | ------------- | ------------- |---------------|
