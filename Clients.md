@@ -1,4 +1,6 @@
 ##mc._clients
+**This is a low level object!**
+
 This is an array of clients, as defined below. **Clients are NOT the same as a player. Please use players if possible!**
 
 ####Client definition
